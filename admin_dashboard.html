@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ShopNest Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h1 class="sidebar-header">ShopNest</h1>
+        <ul class="sidebar-nav">
+            <li><a href="admin_dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="admin_products.html">Products</a></li>
+            <li><a href="admin_orders.html">Orders</a></li>
+            <li><a href="admin_customers.html">Customers</a></li>
+            <li><a href="admin_settings.html">Settings</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="header">
+            <h1>Dashboard</h1>
+            <div class="user-info">
+                <span>Admin User | <a href="admin_login.html">Logout</a></span>
+            </div>
+        </header>
+
+        <section class="dashboard-cards">
+            <div class="stat-card sales">
+                <h3>Total Sales</h3>
+                <p>$12,345</p>
+            </div>
+            <div class="stat-card orders">
+                <h3>New Orders</h3>
+                <p>152</p>
+            </div>
+            <div class="stat-card customers">
+                <h3>New Customers</h3>
+                <p>89</p>
+            </div>
+            <div class="stat-card revenue">
+                <h3>Pending Revenue</h3>
+                <p>$1,250</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Recent Orders</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Total</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1024</td>
+                            <td>John Doe</td>
+                            <td>$99.99</td>
+                            <td><span class="status status-shipped">Shipped</span></td>
+                            <td>2025-10-15</td>
+                        </tr>
+                        <tr>
+                            <td>#1023</td>
+                            <td>Jane Smith</td>
+                            <td>$45.50</td>
+                            <td><span class="status status-pending">Pending</span></td>
+                            <td>2025-10-14</td>
+                        </tr>
+                        <tr>
+                            <td>#1022</td>
+                            <td>Mike Johnson</td>
+                            <td>$120.00</td>
+                            <td><span class="status status-cancelled">Cancelled</span></td>
+                            <td>2025-10-14</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

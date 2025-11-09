@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-layout">
+
+    <div class="admin-panel" id="admin-panel">
+        <aside id="sidebar">
+            <div class="logo">ShopNest</div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="nav-link">📊 Dashboard</a></li>
+                    <li><a href="products.html" class="nav-link">📦 Products</a></li>
+                    <li><a href="orders.html" class="nav-link">🛒 Orders</a></li>
+                    <li><a href="customers.html" class="nav-link">👥 Customers</a></li>
+                    <li><a href="settings.html" class="nav-link">⚙️ Settings</a></li>
+                    <li><a href="profile.html" class="nav-link active">👤 Profile</a></li> <li><a href="login.html" id="logout-btn">🚪 Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <div id="profile" class="page">
+                <div class="header">
+                    <h1>Admin Profile</h1>
+                </div>
+                <div class="card">
+                    <div class="form-group">
+                        <label for="adminName">Name</label>
+                        <input type="text" id="adminName" value="Admin User">
+                    </div>
+                    <div class="form-group">
+                        <label for="adminEmail">Email</label>
+                        <input type="email" id="adminEmail" value="admin@shopnest.com">
+                    </div>
+                     <div class="form-group">
+                         <label for="adminPassword">New Password</label>
+                         <input type="password" id="adminPassword" placeholder="Enter new password to change">
+                     </div>
+                    <button class="btn btn-success">Update Profile</button>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html

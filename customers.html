@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Customers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-layout">
+
+    <div class="admin-panel" id="admin-panel">
+        <aside id="sidebar">
+            <div class="logo">ShopNest</div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="nav-link">📊 Dashboard</a></li>
+                    <li><a href="products.html" class="nav-link">📦 Products</a></li>
+                    <li><a href="orders.html" class="nav-link">🛒 Orders</a></li>
+                    <li><a href="customers.html" class="nav-link active">👥 Customers</a></li> <li><a href="settings.html" class="nav-link">⚙️ Settings</a></li>
+                    <li><a href="profile.html" class="nav-link">👤 Profile</a></li>
+                    <li><a href="login.html" id="logout-btn">🚪 Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <div id="customers" class="page">
+                <div class="header">
+                    <h1>Customers</h1>
+                </div>
+                <div class="card">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Registered On</th>
+                                <th>Total Orders</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>John Doe</td>
+                                <td>john.doe@example.com</td>
+                                <td>2025-08-01</td>
+                                <td>5</td>
+                            </tr>
+                             <tr>
+                                <td>Jane Smith</td>
+                                <td>jane.smith@example.com</td>
+                                <td>2025-07-22</td>
+                                <td>8</td>
+                            </tr>
+                             <tr>
+                                <td>Peter Jones</td>
+                                <td>peter.jones@example.com</td>
+                                <td>2025-06-15</td>
+                                <td>3</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

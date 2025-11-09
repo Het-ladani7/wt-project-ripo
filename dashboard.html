@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-layout">
+
+    <div class="admin-panel" id="admin-panel">
+        <aside id="sidebar">
+            <div class="logo">ShopNest</div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="nav-link active">📊 Dashboard</a></li>
+                    <li><a href="products.html" class="nav-link">📦 Products</a></li>
+                    <li><a href="orders.html" class="nav-link">🛒 Orders</a></li>
+                    <li><a href="customers.html" class="nav-link">👥 Customers</a></li>
+                    <li><a href="settings.html" class="nav-link">⚙️ Settings</a></li>
+                    <li><a href="profile.html" class="nav-link">👤 Profile</a></li>
+                    <li><a href="login.html" id="logout-btn">🚪 Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <div id="dashboard" class="page">
+                <div class="header">
+                    <h1>Dashboard</h1>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Total Revenue</h3>
+                        <p>$45,231.89</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>New Orders</h3>
+                        <p>3,150</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>New Customers</h3>
+                        <p>1,250</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Pending Orders</h3>
+                        <p>75</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h2>Recent Orders</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#1024</td>
+                                <td>John Doe</td>
+                                <td>$99.99</td>
+                                <td>Shipped</td>
+                            </tr>
+                             <tr>
+                                <td>#1023</td>
+                                <td>Jane Smith</td>
+                                <td>$45.50</td>
+                                <td>Processing</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - ShopNest Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <h1 class="sidebar-header">ShopNest</h1>
+        <ul class="sidebar-nav">
+            <li><a href="admin_dashboard.html">Dashboard</a></li>
+            <li><a href="admin_products.html">Products</a></li>
+            <li><a href="admin_orders.html" class="active">Orders</a></li>
+            <li><a href="admin_customers.html">Customers</a></li>
+            <li><a href="admin_settings.html">Settings</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        <header class="header">
+            <h1>Manage Orders</h1>
+        </header>
+
+        <section class="card">
+            <h2>All Orders</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Date</th>
+                            <th>Total</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1024</td>
+                            <td>John Doe</td>
+                            <td>2025-10-15</td>
+                            <td>$99.99</td>
+                            <td><span class="status status-shipped">Shipped</span></td>
+                            <td><a href="admin_order_details.html" class="btn btn-secondary">View</a></td>
+                        </tr>
+                        <tr>
+                            <td>#1023</td>
+                            <td>Jane Smith</td>
+                            <td>2025-10-14</td>
+                            <td>$45.50</td>
+                            <td><span class="status status-pending">Pending</span></td>
+                            <td><a href="admin_order_details.html" class="btn btn-secondary">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

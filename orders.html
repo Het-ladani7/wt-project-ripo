@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Orders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-layout">
+
+    <div class="admin-panel" id="admin-panel">
+        <aside id="sidebar">
+            <div class="logo">ShopNest</div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="nav-link">📊 Dashboard</a></li>
+                    <li><a href="products.html" class="nav-link">📦 Products</a></li>
+                    <li><a href="orders.html" class="nav-link active">🛒 Orders</a></li> <li><a href="customers.html" class="nav-link">👥 Customers</a></li>
+                    <li><a href="settings.html" class="nav-link">⚙️ Settings</a></li>
+                    <li><a href="profile.html" class="nav-link">👤 Profile</a></li>
+                    <li><a href="login.html" id="logout-btn">🚪 Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <div id="orders" class="page">
+                <div class="header">
+                    <h1>Orders</h1>
+                </div>
+                <div class="card">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#1024</td>
+                                <td>John Doe</td>
+                                <td>2025-10-14</td>
+                                <td>$99.99</td>
+                                <td>Shipped</td>
+                                <td><a href="order-details.html" class="btn">View</a></td>
+                            </tr>
+                            <tr>
+                                <td>#1023</td>
+                                <td>Jane Smith</td>
+                                <td>2025-10-14</td>
+                                <td>$45.50</td>
+                                <td>Processing</td>
+                                <td><a href="order-details.html" class="btn">View</a></td>
+                            </tr>
+                             <tr>
+                                <td>#1022</td>
+                                <td>Peter Jones</td>
+                                <td>2025-10-13</td>
+                                <td>$120.00</td>
+                                <td>Delivered</td>
+                                <td><a href="order-details.html" class="btn">View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

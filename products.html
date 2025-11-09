@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-layout">
+
+    <div class="admin-panel" id="admin-panel">
+        <aside id="sidebar">
+            <div class="logo">ShopNest</div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="nav-link">📊 Dashboard</a></li>
+                    <li><a href="products.html" class="nav-link active">📦 Products</a></li> <li><a href="orders.html" class="nav-link">🛒 Orders</a></li>
+                    <li><a href="customers.html" class="nav-link">👥 Customers</a></li>
+                    <li><a href="settings.html" class="nav-link">⚙️ Settings</a></li>
+                    <li><a href="profile.html" class="nav-link">👤 Profile</a></li>
+                    <li><a href="login.html" id="logout-btn">🚪 Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <div id="products" class="page">
+                <div class="header">
+                    <h1>Products</h1>
+                    <a href="add-product.html" class="btn btn-success">＋ Add New Product</a>
+                </div>
+                 <div class="card">
+                     <table>
+                         <thead>
+                             <tr>
+                                 <th>Name</th>
+                                 <th>Price</th>
+                                 <th>Stock</th>
+                                 <th>Status</th>
+                                 <th>Actions</th>
+                             </tr>
+                         </thead>
+                         <tbody>
+                             <tr>
+                                 <td>Stylish Gadget</td>
+                                 <td>$99.99</td>
+                                 <td>150</td>
+                                 <td>Published</td>
+                                 <td>
+                                     <a href="edit-product.html" class="btn">Edit</a>
+                                     <button class="btn btn-danger">Delete</button>
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td>Modern Apparel</td>
+                                 <td>$45.50</td>
+                                 <td>300</td>
+                                 <td>Published</td>
+                                 <td>
+                                     <a href="edit-product.html" class="btn">Edit</a>
+                                     <button class="btn btn-danger">Delete</button>
+                                 </td>
+                             </tr>
+                             <tr>
+                                 <td>Home Essentials</td>
+                                 <td>$24.00</td>
+                                 <td>500</td>
+                                 <td>Published</td>
+                                 <td>
+                                     <a href="edit-product.html" class="btn">Edit</a>
+                                     <button class="btn btn-danger">Delete</button>
+                                 </td>
+                             </tr>
+                         </tbody>
+                     </table>
+                   </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

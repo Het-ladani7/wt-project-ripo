@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Order Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-layout">
+
+    <div class="admin-panel" id="admin-panel">
+        <aside id="sidebar">
+            <div class="logo">ShopNest</div>
+            <nav>
+                <ul>
+                    <li><a href="dashboard.html" class="nav-link">📊 Dashboard</a></li>
+                    <li><a href="products.html" class="nav-link">📦 Products</a></li>
+                    <li><a href="orders.html" class="nav-link active">🛒 Orders</a></li> <li><a href="customers.html" class="nav-link">👥 Customers</a></li>
+                    <li><a href="settings.html" class="nav-link">⚙️ Settings</a></li>
+                    <li><a href="profile.html" class="nav-link">👤 Profile</a></li>
+                    <li><a href="login.html" id="logout-btn">🚪 Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+            
+            <div id="orderDetails" class="page">
+                <div class="header">
+                    <h1>Order Details: #1024</h1>
+                </div>
+                 <div class="order-details-grid">
+                     <div class="card">
+                         <h3>Customer Information</h3>
+                         <p><strong>Name:</strong> John Doe</p>
+                         <p><strong>Email:</strong> john.doe@example.com</p>
+                         <p><strong>Shipping Address:</strong> 123 Main St, Anytown, USA</p>
+                     </div>
+                     <div class="card">
+                         <h3>Order Summary</h3>
+                         <p><strong>Status:</strong> Shipped</p>
+                         <p><strong>Date:</strong> 2025-10-14</p>
+                         <p><strong>Total:</strong> $99.99</p>
+                     </div>
+                 </div>
+                 <div class="card">
+                     <h3>Products in Order</h3>
+                     <table>
+                         <thead>
+                             <tr>
+                                 <th>Product</th>
+                                 <th>Price</th>
+                                 <th>Quantity</th>
+                                 <th>Total</th>
+                             </tr>
+                         </thead>
+                         <tbody>
+                             <tr>
+                                 <td>Stylish Gadget</td>
+                                 <td>$99.99</td>
+                                 <td>1</td>
+                                 <td>$99.99</td>
+                             </tr>
+                         </tbody>
+                     </table>
+                 </div>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>
